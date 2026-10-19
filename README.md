@@ -10,9 +10,11 @@ This repository serves as a showcase for my initial journey into Python programm
 El Prince Kitchen Management System
 ​Overview
 A high-efficiency logistical solution engineered for "El Prince" restaurant to optimize kitchen operations during high-pressure scenarios, specifically tailored for peak demand hours during Ramadan. This Python-based application streamlines resource allocation and time management to ensure seamless service delivery.
+
 ​Core Capabilities & Value Proposition
 ​Dynamic Inventory Optimization: Implements an algorithmic approach to calculate precise inventory requirements (e.g., rice pot units) based on real-time customer volume inputs, effectively minimizing food waste and overhead.
 ​Operational Intelligence: Features a sophisticated countdown and scheduling integration that synchronizes kitchen tasks with the Iftar timeline.
+
 ​Performance Impact: Provides actionable insights by automatically calculating the optimal start time for meal preparation, ensuring that service remains consistent and on-schedule despite extreme demand fluctuations.
 
 ### El Prince Kitchen System:
@@ -25,9 +27,11 @@ A high-efficiency logistical solution engineered for "El Prince" restaurant to o
 Sales Analysis & Optimization Tool
 ​Overview
 An automated data-processing utility designed to replace manual sales tracking with a streamlined, analytical workflow. This tool transforms raw transaction inputs into meaningful business intelligence, allowing for rapid performance assessment and data-driven decision-making.
+
 ​Core Capabilities & Value Proposition
 ​Automated Revenue Analytics: Processes product-level input to generate total revenue metrics instantaneously, reducing manual calculation errors.
 ​Performance Metrics & Trend Identification: Features a "King of Sales" algorithm that automatically identifies high-performing products, providing immediate insights into inventory demand and profit drivers.
+
 ​Decision Support: Delivers summarized output that facilitates smarter inventory management and strategic stocking decisions, helping businesses focus on high-value product lines.
 
 ![Sales Result](sales_result.jpg)
@@ -46,10 +50,13 @@ An automated data-processing utility designed to replace manual sales tracking w
 Asset Goal & Investment Projection Engine
 ​Overview
 A sophisticated financial modeling utility developed to bridge the gap between personal savings and long-term asset acquisition. By leveraging complex computational logic, this tool simulates future growth scenarios, enabling users to make informed, data-driven decisions regarding their investment strategies and timelines.
+
 ​Core Capabilities & Value Proposition
 ​Multi-Variable Financial Modeling: Integrates critical variables including monthly salary, investment ratios, expected annual return rates, and asset price appreciation (inflation) to provide a comprehensive financial trajectory.
+
 ​Time-to-Goal Estimation: Features a robust calculation engine that determines the exact duration (years and months) required to reach a specific financial milestone, providing users with a realistic roadmap toward their objectives.
 ​Inflation & Purchasing Power Analysis: Unlike basic savings calculators, this tool factors in the annual increase in asset prices. By comparing total savings against the projected future cost of the asset, it provides a highly accurate "purchasing power" assessment.
+
 ​Strategic Planning Support: Empowers users to run "what-if" scenarios by adjusting input parameters, facilitating a better understanding of how different saving rates or market returns impact the feasibility of major life goals.
 
 ### Asset Goal Calculator: 
@@ -60,15 +67,18 @@ A sophisticated financial modeling utility developed to bridge the gap between p
 
 Automated File Organizer
 ​An automated Python script designed to clean, sort, and manage cluttered directories by filtering and moving files into specific folders based on their extensions.
+
 ​As a Data Analyst, keeping data environments structured is essential. This project automates the initial Data Triage and file organization process, saving time and establishing a reliable pipeline before the data extraction and transformation (ETL) phases.
-​🧠 Logic & Workflow
+
+​ Logic & Workflow
 ​The script executes through three logical phases:
 ​Directory Scanning: It reads the specified path and gathers a comprehensive list of all contained files using the os module.
 ​Directory Creation: It checks for the existence of target folders (csv_files, image_files, text_files). If they do not exist, it dynamically creates them.
 ​File Sorting & Routing: It loops through each file, identifies its format (e.g., .csv, .png, .txt), and safely transfers it to its designated folder utilizing the shutil library.
-​🚀 Key Features
+​ Key Features
 ​Dynamic Folder Checking: Prevents script crashes by verifying folder existence before creation.
 ​Automated File Routing: Uses conditional logic to sort files instantly.
+
 ​Robust Path Handling: Implements os.path.join to ensure cross-platform compatibility and avoid path string syntax errors.
 ​Streamlined Efficiency: Eliminates manual file sorting, allowing more focus on core data analysis tasks.
 
@@ -101,6 +111,7 @@ Books to Scrape(`web_scraping.py)
 ​Technical Challenges and Solutions
 ​1. Scope and Variable Overwriting in Loops
 ​Challenge: An initial logical error occurred when separating the iteration logic from the extraction output across different notebook cells. The printing function was placed outside the execution block of the loop, causing the program to output only the final record of the scraped dataset due to continuous variable overwriting.
+
 ​Solution: Restructured the notebook execution sequence by encapsulating both the data parsing and the output printing within a single unified for loop block, maintaining strict indentation integrity.
 
 
