@@ -6,7 +6,7 @@ This repository serves as a showcase for my initial journey into Python programm
 
 ## 🚀 Projects Portfolio
 
-### 1️⃣ El Prince Kitchen Management System (`elprince_kitchen_system.py`) 👨‍🍳
+###  El Prince Kitchen Management System (`elprince_kitchen_system.py`) 👨‍🍳
 El Prince Kitchen Management System
 ​Overview
 A practical Python tool I built while working at "El Prince" restaurant during the busy Ramadan rush.
@@ -20,7 +20,7 @@ A practical Python tool I built while working at "El Prince" restaurant during t
 
 
 
-### 2️⃣ Sales Analysis & Optimization Tool (`sales_analysis.py`) 📈
+###  Sales Analysis & Optimization Tool (`sales_analysis.py`) 📈
 Sales Analysis & Optimization Tool
 ​Overview
 An automated data-processing utility designed to replace manual sales tracking with a streamlined, analytical workflow. This tool transforms raw transaction inputs into meaningful business intelligence, allowing for rapid performance assessment and data-driven decision-making.
@@ -34,16 +34,8 @@ An automated data-processing utility designed to replace manual sales tracking w
 ![Sales Result](sales_result.jpg)
 
 
-### 3️⃣ Personal Expense Tracker (`expense_tracker.py`) 💰
-* **Problem:** Lack of visibility into daily spending habits and difficulty in managing personal budgets.
-* **Solution:** An automated financial monitoring tool to enforce fiscal discipline.
-* **Key Functionality:** Users can input daily expenses, which are tracked against a budget. The script includes an automated "High-Price Alert" system that warns users when spending exceeds specific, predefined thresholds, helping users maintain better control over their finances.
 
-
-![Expense Result](expense_result.png)
-
-
-### 4️⃣ Asset Goal & Investment Calculator (`asset_calculator.py`) 🏦
+###  Asset Goal & Investment Calculator (`asset_calculator.py`) 🏦
 Asset Goal & Investment Projection Engine
 ​Overview
 A sophisticated financial modeling utility developed to bridge the gap between personal savings and long-term asset acquisition. By leveraging complex computational logic, this tool simulates future growth scenarios, enabling users to make informed, data-driven decisions regarding their investment strategies and timelines.
@@ -87,46 +79,6 @@ Automated File Organizer
 
 ________________________________________________________________-
 
-6️⃣ Web Scraping and Data Extraction Project:
-Books to Scrape(`web_scraping.py)
-
-​Project Overview
-
-​This project focuses on automated data extraction and collection from the web using Python. The primary objective is to scrape a multi-page e-commerce website to extract book details, including their full titles and prices. Instead of relying on pre-existing static datasets, this project demonstrates the ability to gather live, raw data from the web, which is a foundational step in any data analysis workflow.
-
-​Core Features
-​Automated HTTP requests to retrieve website source code.
-​Parsing HTML structures to locate and isolate specific data points.
-​Extraction of nested attributes and text elements from web pages.
-​Data structuring capabilities for future analysis.
-​Technologies Used
-​Python: The core programming language.
-
-​Jupyter Notebook: The development environment used for writing and testing the code interactively.
-​BeautifulSoup4 (bs4): For parsing HTML documents and navigating the DOM tree structure.
-​Requests: For handling HTTP requests to fetch webpage data.
-​Technical Challenges and Solutions
-​1. Scope and Variable Overwriting in Loops
-​Challenge: An initial logical error occurred when separating the iteration logic from the extraction output across different notebook cells. The printing function was placed outside the execution block of the loop, causing the program to output only the final record of the scraped dataset due to continuous variable overwriting.
-
-​Solution: Restructured the notebook execution sequence by encapsulating both the data parsing and the output printing within a single unified for loop block, maintaining strict indentation integrity.
-
-
-​2. Python Reserved Keyword Conflicts
-​Challenge: A SyntaxError was encountered when trying to filter HTML elements by their CSS class names using the standard class keyword, which is reserved for object-oriented programming in native Python.
-​Solution: Resolved the syntax conflict by utilizing the BeautifulSoup-specific class_ argument, allowing the script to target specific HTML element classes smoothly.
-​
-
-3. Character Encoding Issues
-​Challenge: The extracted price data contained unexpected corrupted characters (e.g., Â£) preceding the currency symbol. This happened due to a mismatch between the website's character encoding format and the default parsing interpretation.
-​Solution: Identified the encoding discrepancy and introduced proper text decoding mechanisms to clean the textual output, ensuring a standardized and accurate dataset.
-
-
-
-
-#### web scraping :
-![web scraping](web_scraping_prev.png)
-![web scraping](web_scraping_prev2.png)
 
 ------------
 
