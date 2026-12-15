@@ -9,13 +9,10 @@ This repository serves as a showcase for my initial journey into Python programm
 ### 1️⃣ El Prince Kitchen Management System (`elprince_kitchen_system.py`) 👨‍🍳
 El Prince Kitchen Management System
 ​Overview
-A high-efficiency logistical solution engineered for "El Prince" restaurant to optimize kitchen operations during high-pressure scenarios, specifically tailored for peak demand hours during Ramadan. This Python-based application streamlines resource allocation and time management to ensure seamless service delivery.
-
-​Core Capabilities & Value Proposition
-​Dynamic Inventory Optimization: Implements an algorithmic approach to calculate precise inventory requirements (e.g., rice pot units) based on real-time customer volume inputs, effectively minimizing food waste and overhead.
-​Operational Intelligence: Features a sophisticated countdown and scheduling integration that synchronizes kitchen tasks with the Iftar timeline.
-
-​Performance Impact: Provides actionable insights by automatically calculating the optimal start time for meal preparation, ensuring that service remains consistent and on-schedule despite extreme demand fluctuations.
+A practical Python tool I built while working at "El Prince" restaurant during the busy Ramadan rush.
+​The Problem: During peak hours before Iftar, estimating how much rice to cook and when to start preparation often led to delays or food waste.
+​How It Works: Based on the expected number of customers and the remaining time before Iftar, the script calculates the required number of rice pots and suggests the exact time to start cooking.
+​What I Learned: This project taught me how to turn a real-life operational problem into a simple automated solution using Python.
 
 ### El Prince Kitchen System:
 ![Kitchen Result](El_Prince.png)
