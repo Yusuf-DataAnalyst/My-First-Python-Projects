@@ -51,38 +51,12 @@ A sophisticated financial modeling utility developed to bridge the gap between p
 ### Asset Goal Calculator: 
 ![Asset Result](AssetGoalCalculator.jpg) 
 
-
-5️⃣ Automated File Organizer (`file_organizer.py`)
-
-Automated File Organizer
-​An automated Python script designed to clean, sort, and manage cluttered directories by filtering and moving files into specific folders based on their extensions.
-
-​As a Data Analyst, keeping data environments structured is essential. This project automates the initial Data Triage and file organization process, saving time and establishing a reliable pipeline before the data extraction and transformation (ETL) phases.
-
-​ Logic & Workflow
-​The script executes through three logical phases:
-​Directory Scanning: It reads the specified path and gathers a comprehensive list of all contained files using the os module.
-​Directory Creation: It checks for the existence of target folders (csv_files, image_files, text_files). If they do not exist, it dynamically creates them.
-​File Sorting & Routing: It loops through each file, identifies its format (e.g., .csv, .png, .txt), and safely transfers it to its designated folder utilizing the shutil library.
-​ Key Features
-​Dynamic Folder Checking: Prevents script crashes by verifying folder existence before creation.
-​Automated File Routing: Uses conditional logic to sort files instantly.
-
-​Robust Path Handling: Implements os.path.join to ensure cross-platform compatibility and avoid path string syntax errors.
-​Streamlined Efficiency: Eliminates manual file sorting, allowing more focus on core data analysis tasks.
-
-
-
-
-### file organizer :
-![file organizer](file_organizer.png) 
-
 ________________________________________________________________-
 
 
 ------------
 
-# 7️⃣ US Companies Web Scraper
+#  US Companies Web Scraper
 
 A robust Python script designed to extract, clean, and structure data regarding the largest companies in the United States by revenue from Wikipedia. This project demonstrates end-to-end data collection (Web Scraping), handling HTTP request headers, data cleaning, and structured storage using Pandas.
 
